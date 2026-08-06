@@ -40,6 +40,35 @@
 .line3{
   font-size: 1em;
 }
+.homedetails button{
+  padding: 10px 30px;
+  background-color: rgb(25, 25, 124);
+  color: black;
+  border: 2px solid rgb(25, 25, 124);
+  margin-top: 30px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+.homedetails button:hover{
+  background-color: transparent;
+  color: rgb(25, 25, 124);
+  transition: all 0.2s;
+  cursor: pointer;
+}
+@media (max-width: 750px) {
+  #home{
+    flex-direction: column-reverse;
+  } 
+  .lefthome{
+    width: 100%;
+    height: 30vh;
+  }
+  .righthome{
+    width: 100%;
+    height: 50vh;
+    align-items: end;
+  }
+}
 .cursor{
   animation: blink 0.8s steps(1) infinite;
 }

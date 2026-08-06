@@ -34,6 +34,8 @@ function Home() {
     return () => clearTimeout(typingTimer)
   }, [isDeleting, roleIndex, typedRole])
 
+  
+
   return (
     <div id="home">
    <div className="lefthome">
@@ -41,8 +43,9 @@ function Home() {
       <div className="line1">I'M</div>
       <div className="line2">ABHINAV&nbsp;KAUSHAL</div>
       <div className="line3">
-        {typedRole}<span className="cursor">_</span>
+        {typedRole}<span className="cursor">!</span>
       </div>
+      <button>HIRE ME</button>
     </div>
 
    </div>
