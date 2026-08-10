@@ -33,7 +33,7 @@
 .line2{
   font-size: 2.5em;
   white-space: nowrap;
-  background: linear-gradient(to right, rgb(25, 25, 124),white);
+  background: linear-gradient(to right, rgb(181, 181, 234),white);
   background-clip: text;
   color: transparent;
 }
@@ -42,7 +42,7 @@
 }
 .homedetails button{
   padding: 10px 30px;
-  background-color: rgb(25, 25, 124);
+  background-color: rgb(181, 181, 234);
   color: black;
   border: 2px solid rgb(25, 25, 124);
   margin-top: 30px;
@@ -51,7 +51,7 @@
 }
 .homedetails button:hover{
   background-color: transparent;
-  color: rgb(25, 25, 124);
+  color: rgb(181, 181, 234);
   transition: all 0.2s;
   cursor: pointer;
 }
