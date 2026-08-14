@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import "./Home.css"
 import man from "../../assets/man.avif"
 
-const roles = ["MERN STACK DEVELOPER", "FULL STACK WEB DEVELOPER"]
+const roles = ["MERN STACK WEB DEVELOPER", "FULL STACK WEB DEVELOPER"]
 
 function Home() {
   const [roleIndex, setRoleIndex] = useState(0)

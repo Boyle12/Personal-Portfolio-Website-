@@ -21,7 +21,7 @@ nav ul a:hover{
   color: aqua;
   border-bottom: 2px solid white; 
 }
-ul{
+nav ul{
   display: flex;
   align-items: center;
   justify-content: center;

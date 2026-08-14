@@ -9,6 +9,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 40px;
 }
 .circle{
   width: 60px;
@@ -22,16 +23,63 @@
   align-items: center;
   flex-direction: column;
   justify-content: center;
+  transform: translateX(20px);
+  align-self: center;
 }
 .line{
   width: 2px;
   height: 100px;
   background-color: aliceblue;
+  
 }
 .aboutdetails{
-  color: white;
+  display: flex;
+  gap: 40px;
+  flex-direction: column;
   margin-top: 30px;
 }
-.personalinfo h1{
-
+.aboutdetails ul{
+  list-style: none;
+}
+.aboutdetails h1{
+  background: linear-gradient(to right, rgb(223, 30, 56),white);
+  background-clip: text;
+  color: transparent;
+}
+.aboutdetails li{
+  color: white;
+}
+.aboutdetails span{
+  color: rgb(181, 181, 234);
+}
+.aboutdetails .personalinfo ul li .icon{
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+  margin: 0 8px 0 6px;
+}
+.aboutdetails .personalinfo ul li .icon {
+  display: inline-block;
+  filter: invert(1) brightness(2);
+}
+.rightabout{
+  width: 50%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
+@media (max-width:750px) {
+  #about{
+    flex-direction: column;
+  }
+  .leftabout{
+    width: 100%;
+    padding: 10%;
+  }
+  .rightabout{
+    width: 100%;
+  }
 }
