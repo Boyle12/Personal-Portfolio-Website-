@@ -12,6 +12,9 @@
   box-shadow: 2px 2px 10px peachpuff, 2px 2px 0.5px blue;
   border-radius: 100px;
   transition: all 0.2s;
+  cursor: pointer;
+  flex-shrink: 0;
+  padding: 10px;
 }
 /*
 .card :hover{
