@@ -25,13 +25,22 @@
   justify-content: center;
   transform: translateX(20px);
   align-self: center;
+  gap: 8px;
 }
+
 .line{
   width: 2px;
-  height: 100px;
+  height: 40px;
   background-color: aliceblue;
-  
+  margin: 0 auto;
+  z-index: 0;
 }
+
+.circle{
+  z-index: 1;
+  margin: 0;
+}
+
 .aboutdetails{
   display: flex;
   gap: 40px;

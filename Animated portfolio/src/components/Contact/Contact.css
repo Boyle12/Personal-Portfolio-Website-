@@ -1,0 +1,151 @@
+#contact{
+  height: 100%;
+  display: flex;
+}
+.leftcontact{
+  width: 50%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  filter: drop-shadow(2px 2px 10px rgb(163, 163, 244));
+}
+.leftcontact img{
+  width: 50%;
+  border-radius: 10%
+}
+.rightcontact {
+  position: relative;
+  width: 50%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: transparent; 
+  overflow: hidden;
+}
+.sphere {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+
+  background: radial-gradient(circle at 35% 35%, #565e6d, #252b36 60%, #0d1015 100%);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
+}
+
+.sphere-1 {
+  width: 140px;
+  height: 140px;
+  top: 15%;
+  left: 20%;
+  z-index: 1;
+}
+
+.sphere-2 {
+  width: 220px;
+  height: 220px;
+  top: 25%;
+  right: 12%;
+  z-index: 1;
+}
+
+.sphere-3 {
+  width: 190px;
+  height: 190px;
+  bottom: 18%;
+  left: 15%;
+  z-index: 1;
+}
+.contact-form {
+  position: relative;
+  z-index: 2; 
+  width: 90%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 36px 30px;
+  border-radius: 28px;
+  
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+  color: #fff;
+}
+
+.contact-form h2 {
+  margin: 0 0 10px;
+  font-size: 1.6rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #f1f3f5;
+}
+
+.contact-form label {
+  font-size: 0.85rem;
+  color: #a0a6b5;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 12px 16px;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #787f8f;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.contact-form .btn {
+  margin-top: 10px;
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  background: #3e444f;
+  color: #f1f3f5;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.contact-form .btn:hover {
+  background: #4e5563;
+  transform: translateY(-2px);
+}
+
+.form-note {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #787f8f;
+  margin-top: 4px;
+}
+
+@media (max-width:750px) {
+  #contact{
+    flex-direction: column;
+  }
+  .leftcontact{
+    width: 100%;
+  }
+  .rightcontact{
+    width: 100%;
+  }
+}

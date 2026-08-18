@@ -22,5 +22,6 @@
   font-size: 4vmax;
   background: linear-gradient(to right, rgb(232, 179, 188),white);
   background-clip: text;
-  color: transparent;
+  color: transparent;text-align: center;
+
 }
