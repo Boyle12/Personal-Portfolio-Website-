@@ -1,10 +1,35 @@
 import { useEffect, useState } from 'react'
 import "./Home.css"
 import man from "../../assets/man.avif"
-
+import gsap from 'gsap';
+import { useGSAP } from '@gsap/react';
 const roles = ["MERN STACK WEB DEVELOPER", "FULL STACK WEB DEVELOPER"]
 
 function Home() {
+  useGSAP(()=>{
+    let t11 = gsap.timeline();
+    t11.from(".line1",{
+      y:100,
+      duration:1,
+      opacity:0
+    })
+    t11.from(".line2",{
+      y:100,
+      duration:1,
+      opacity:0
+    })
+    t11.from(".line3",{
+      y:80,
+      duration:1,
+      opacity:0
+    })
+    gsap.from(".righthome img",{
+      x:900,
+      duration:1,
+      opacity:0
+    })
+  })
+
   const [roleIndex, setRoleIndex] = useState(0)
   const [typedRole, setTypedRole] = useState("")
   const [isDeleting, setIsDeleting] = useState(false)
@@ -34,7 +59,6 @@ function Home() {
     return () => clearTimeout(typingTimer)
   }, [isDeleting, roleIndex, typedRole])
 
-  
 
   return (
     <div id="home">

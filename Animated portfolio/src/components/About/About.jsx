@@ -5,7 +5,43 @@ import Card from '../Card/Card'
 import mern from '../../assets/mern.png'
 import java from '../../assets/java.png'
 import dsa from '../../assets/dsa.png'
+import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { useGSAP } from '@gsap/react';gsap.registerPlugin(ScrollTrigger);
+
 function About() {
+  useGSAP(()=>{
+    gsap.from(".circle",{
+      x:-100,
+      duration:1,
+      opacity:0,
+      stagger:1,
+      scrollTrigger:{
+        trigger:".circle",
+        scroll:"body",
+        scrub:2,
+        markers:true,
+        start:"top 50%",
+        end:"top 20%"
+      }
+    })
+    gsap.from(".line",{
+      x:-100,
+      duration:1,
+      opacity:0,
+      stagger:1,
+      scrollTrigger:{
+        trigger:".circle",
+        scroll:"body",
+        scrub:2,
+        markers:true,
+        start:"top 50%",
+        end:"top 20%"
+      }
+    })
+
+  })
+    
   return (
     <div id="about">
       <div className="leftabout">

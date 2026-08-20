@@ -11,7 +11,7 @@
   filter: drop-shadow(2px 2px 10px rgb(163, 163, 244));
 }
 .leftcontact img{
-  width: 50%;
+  width: 70%;
   border-radius: 10%
 }
 .rightcontact {
@@ -33,7 +33,6 @@
   background: radial-gradient(circle at 35% 35%, #565e6d, #252b36 60%, #0d1015 100%);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
 }
-
 .sphere-1 {
   width: 140px;
   height: 140px;
@@ -41,7 +40,6 @@
   left: 20%;
   z-index: 1;
 }
-
 .sphere-2 {
   width: 220px;
   height: 220px;
@@ -49,7 +47,6 @@
   right: 12%;
   z-index: 1;
 }
-
 .sphere-3 {
   width: 190px;
   height: 190px;
@@ -75,7 +72,6 @@
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
   color: #fff;
 }
-
 .contact-form h2 {
   margin: 0 0 10px;
   font-size: 1.6rem;
@@ -84,12 +80,10 @@
   text-align: center;
   color: #f1f3f5;
 }
-
 .contact-form label {
   font-size: 0.85rem;
   color: #a0a6b5;
 }
-
 .contact-form input,
 .contact-form textarea {
   background: rgba(255, 255, 255, 0.1);
@@ -101,18 +95,15 @@
   outline: none;
   transition: all 0.2s ease;
 }
-
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
   color: #787f8f;
 }
-
 .contact-form input:focus,
 .contact-form textarea:focus {
   background: rgba(255, 255, 255, 0.15);
   border-color: rgba(255, 255, 255, 0.3);
 }
-
 .contact-form .btn {
   margin-top: 10px;
   padding: 12px 16px;
@@ -125,27 +116,41 @@
   cursor: pointer;
   transition: background 0.2s ease, transform 0.15s ease;
 }
-
 .contact-form .btn:hover {
   background: #4e5563;
   transform: translateY(-2px);
 }
-
 .form-note {
   text-align: center;
   font-size: 0.8rem;
   color: #787f8f;
   margin-top: 4px;
 }
-
 @media (max-width:750px) {
   #contact{
     flex-direction: column;
+    display: flex;
+    gap: 80px;
+    padding: 10px 0 30px;
   }
-  .leftcontact{
+ 
+.leftcontact {
     width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10%;
+
   }
-  .rightcontact{
+  .leftcontact img{
+    width: 70%;
+  }
+  .rightcontact {
     width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
   }
 }

@@ -80,15 +80,34 @@
   flex-direction: column;
   gap: 20px;
 }
-@media (max-width:750px) {
-  #about{
+@media (max-width: 750px) {
+  #about {
+    display: flex;
     flex-direction: column;
+    gap: 18px;
+    padding: 10px 0 30px;
   }
-  .leftabout{
+  .leftabout {
     width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     padding: 10%;
+
   }
-  .rightabout{
+  .rightabout {
     width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  #projects {
+    margin-top: 0;
+    padding-top: 0;
+  }
+  .slider {
+    gap: 20px;
   }
 }

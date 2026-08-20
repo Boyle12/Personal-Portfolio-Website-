@@ -25,3 +25,16 @@
   color: transparent;text-align: center;
 
 }
+@media (max-width: 750px) {
+  #para{
+    flex-direction: column;
+    font-size: 35px;
+  }
+  .slider{
+    font-size: small;
+  }
+  .slider-img {
+    width: 500px;
+    padding: 20px;
+  }
+}

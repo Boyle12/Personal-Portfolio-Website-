@@ -44,4 +44,18 @@
   background: linear-gradient(to right rgb(181, 181, 234), white);
   background-clip: text;
   color: rgb(226, 190, 196);
+}
+@media (max-width: 750px){
+  .card{
+    max-width: 260px;
+    height: 120px;
+    border-radius: 60px;
   }
+  .hovercard img{
+    height: 60%;
+    width: auto;
+  }
+  .card h1{
+    font-size: 16px;
+  }
+}
