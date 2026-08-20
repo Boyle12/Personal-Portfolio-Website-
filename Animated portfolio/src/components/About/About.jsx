@@ -20,9 +20,8 @@ function About() {
         trigger:".circle",
         scroll:"body",
         scrub:2,
-        markers:true,
-        start:"top 50%",
-        end:"top 20%"
+        start:"top 60%",
+        end:"top 30%"
       }
     })
     gsap.from(".line",{
@@ -31,12 +30,53 @@ function About() {
       opacity:0,
       stagger:1,
       scrollTrigger:{
-        trigger:".circle",
+        trigger:".line",
         scroll:"body",
         scrub:2,
-        markers:true,
-        start:"top 50%",
-        end:"top 20%"
+        start:"top 60%",
+        end:"top 30%"
+      }
+    })
+
+    gsap.from(".aboutdetails h1",{
+      x:-100,
+      duration:1,
+      opacity:0,
+      stagger:1,
+      scrollTrigger:{
+        trigger:".aboutdetails h1",
+        scroll:"body",
+        scrub:2,
+        start:"top 60%",
+        end:"top 30%"
+      }
+    })
+
+    gsap.from(".aboutdetails ul",{
+      y:100,
+      duration:1,
+      opacity:0,
+      stagger:1,
+      scrollTrigger:{
+        trigger:".aboutdetails ul",
+        scroll:"body",
+        scrub:2,
+        start:"top 60%",
+        end:"top 30%"
+      }
+    })
+
+    gsap.from(".rightabout",{
+      x:100,
+      duration:1,
+      opacity:0,
+      stagger:1,
+      scrollTrigger:{
+        trigger:".rightabout",
+        scroll:"body",
+        scrub:2,
+        start:"top 60%",
+        end:"top 30%"
       }
     })
 
